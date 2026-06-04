@@ -1,0 +1,1 @@
+# android-gs1-copy-scanner
